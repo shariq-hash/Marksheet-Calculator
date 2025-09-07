@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marksheet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Student Marksheet</h2>
+  <table>
+    <tr>
+      <th>Subject</th>
+      <th>Marks</th>
+    </tr>
+    <tr>
+      <td>Chemistry</td>
+      <td><input type="number" id="chem" min="0" max="100"></td>
+    </tr>
+    <tr>
+      <td>Math</td>
+      <td><input type="number" id="math" min="0" max="100"></td>
+    </tr>
+    <tr>
+      <td>Computer</td>
+      <td><input type="number" id="comp" min="0" max="100"></td>
+    </tr>
+    <tr>
+      <td>English</td>
+      <td><input type="number" id="eng" min="0" max="100"></td>
+    </tr>
+    <tr>
+      <td>Physics</td>
+      <td><input type="number" id="phy" min="0" max="100"></td>
+    </tr>
+  </table>
+
+  <button onclick="calculate()">Calculate Percentage</button>
+
+  <div class="result" id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
